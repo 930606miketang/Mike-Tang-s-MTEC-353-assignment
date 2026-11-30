@@ -1,0 +1,3 @@
+/Users/tangxinquan/Desktop/Mike-Tang-s-MTEC-353-assignment/FinalProject/StatusReport/build/CMakeFiles/SimpleReverb.dir
+/Users/tangxinquan/Desktop/Mike-Tang-s-MTEC-353-assignment/FinalProject/StatusReport/build/CMakeFiles/edit_cache.dir
+/Users/tangxinquan/Desktop/Mike-Tang-s-MTEC-353-assignment/FinalProject/StatusReport/build/CMakeFiles/rebuild_cache.dir
