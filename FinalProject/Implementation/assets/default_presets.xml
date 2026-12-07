@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SimpleJuceReverbPresets>
+  <Preset name="Tight Room" roomSize="0.25" damping="0.65" wetLevel="0.25" dryLevel="0.85"/>
+  <Preset name="Default Studio" roomSize="0.50" damping="0.50" wetLevel="0.35" dryLevel="0.70"/>
+  <Preset name="Large Hall" roomSize="0.85" damping="0.30" wetLevel="0.50" dryLevel="0.70"/>
+</SimpleJuceReverbPresets>
